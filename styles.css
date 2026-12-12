@@ -1514,100 +1514,124 @@ textarea {
 }
 
 /* ==========================================================================
-   Passive Enamel Polish & Editorial Aura Cursor
+   Sculpted Dental Brush Cursor & Progressive Enamel Polish
    ========================================================================== */
-.polish-counter {
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--emerald-mid);
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-  background: var(--bg-sand);
-  transition: background 0.3s ease, color 0.3s ease;
+.enamel-strip {
+  margin-top: 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 24px rgba(18, 56, 49, 0.05);
 }
 
-.polish-counter.is-complete {
-  background: var(--gold-soft);
+.enamel-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  transition: color 0.35s ease;
+}
+
+.enamel-strip.is-gleaming .enamel-label {
   color: var(--emerald-deep);
 }
 
-.polish-spot {
-  display: inline-flex;
+.enamel-tiles {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  width: 22px;
-  height: 22px;
-  margin-left: 8px;
-  border-radius: 50%;
-  font-size: 0.78rem;
-  color: rgba(18, 56, 49, 0.28);
-  background: rgba(18, 56, 49, 0.05);
-  vertical-align: middle;
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s ease, background 0.4s ease, box-shadow 0.4s ease;
-  user-select: none;
+  gap: 7px;
 }
 
-.visit .polish-spot {
-  color: rgba(250, 247, 242, 0.25);
-  background: rgba(250, 247, 242, 0.07);
+.enamel-tile {
+  position: relative;
+  width: 26px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  transition: transform 0.25s ease;
 }
 
-.polish-spot.is-polished {
-  color: var(--gold);
-  background: rgba(196, 154, 91, 0.16);
-  transform: scale(1.18) rotate(18deg);
-  box-shadow: 0 0 14px rgba(196, 154, 91, 0.35);
+.enamel-tile svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
 }
 
-.sparkle-mote {
+.enamel-tile .tooth-body {
+  fill: #ffffff;
+  stroke: rgba(18, 56, 49, 0.22);
+  stroke-width: 1.5;
+  transition: filter 0.25s ease, stroke 0.3s ease;
+}
+
+.enamel-tile .tooth-stain {
+  fill: #c68b45;
+  opacity: calc(var(--stain, 0) * 0.58);
+  transition: opacity 0.12s linear;
+}
+
+.enamel-tile.is-clean .tooth-body {
+  stroke: var(--gold);
+  filter: drop-shadow(0 0 6px rgba(196, 154, 91, 0.35));
+}
+
+.enamel-tile.is-scrubbing {
+  transform: scale(1.12) rotate(-4deg);
+}
+
+/* Mint Water Micro-Bubbles */
+.mint-bubble {
   position: fixed;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1.4px solid rgba(92, 225, 184, 0.9);
+  background: rgba(255, 255, 255, 0.75);
   pointer-events: none;
-  z-index: 150;
-  font-size: 10px;
-  color: var(--gold);
+  z-index: 190;
   transform: translate(-50%, -50%);
-  animation: moteFade 0.65s ease-out forwards;
+  animation: bubblePop 0.55s ease-out forwards;
 }
 
-@keyframes moteFade {
+@keyframes bubblePop {
   0% {
-    opacity: 0.85;
-    transform: translate(-50%, -50%) scale(0.7);
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(0.5);
   }
   100% {
     opacity: 0;
-    transform: translate(-50%, calc(-50% - 14px)) scale(1.3);
+    transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% - 16px)) scale(1.35);
   }
 }
 
-/* Custom Desktop Aura Cursor (fine pointers only) */
-.nova-cursor-dot,
-.nova-cursor-ring {
+/* Sculpted Toothbrush Cursor (Desktop fine pointers only) */
+.nova-brush-cursor {
   position: fixed;
   top: 0;
   left: 0;
   pointer-events: none;
-  z-index: 200;
+  z-index: 220;
   opacity: 0;
+  margin: -6px 0 0 -5px;
   transform: translate3d(-100px, -100px, 0);
-  transition: opacity 0.25s ease, width 0.22s ease, height 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+  filter: drop-shadow(0 6px 10px rgba(18, 56, 49, 0.18));
+  transition: opacity 0.2s ease;
 }
 
-.nova-cursor-dot {
-  width: 7px;
-  height: 7px;
-  margin: -3.5px 0 0 -3.5px;
-  border-radius: 50%;
-  background: var(--emerald-deep);
+.nova-brush-cursor svg {
+  display: block;
+  transform-origin: 6px 6px;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.nova-cursor-ring {
-  width: 30px;
-  height: 30px;
-  margin: -15px 0 0 -15px;
-  border-radius: 50%;
-  border: 1.5px solid rgba(196, 154, 91, 0.75);
-  background: rgba(196, 154, 91, 0.04);
+.nova-brush-cursor .brush-halo {
+  transition: r 0.2s ease, fill 0.2s ease;
 }
 
 body.has-nova-cursor,
@@ -1616,30 +1640,38 @@ body.has-nova-cursor button {
   cursor: none;
 }
 
-body.has-nova-cursor .nova-cursor-dot,
-body.has-nova-cursor .nova-cursor-ring {
+body.has-nova-cursor input,
+body.has-nova-cursor textarea,
+body.has-nova-cursor select {
+  cursor: text;
+}
+
+body.has-nova-cursor .nova-brush-cursor {
   opacity: 1;
 }
 
-.nova-cursor-ring.is-hovering {
-  width: 44px;
-  height: 44px;
-  margin: -22px 0 0 -22px;
-  border-color: var(--gold);
-  background: rgba(196, 154, 91, 0.12);
+body.has-nova-cursor .nova-brush-cursor.is-hidden-on-input {
+  opacity: 0;
 }
 
-.nova-cursor-dot.is-hovering {
-  background: var(--gold);
+.nova-brush-cursor.is-hovering svg {
+  transform: rotate(-10deg) scale(1.1);
 }
 
-.nova-cursor-ring.is-pressed {
-  transform: scale(0.86);
+.nova-brush-cursor.is-hovering .brush-halo {
+  fill: rgba(196, 154, 91, 0.34);
+}
+
+.nova-brush-cursor.is-scrubbing svg {
+  transform: rotate(-20deg) scale(1.06);
+}
+
+.nova-brush-cursor.is-pressed svg {
+  transform: rotate(8deg) scale(0.94);
 }
 
 @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
-  .nova-cursor-dot,
-  .nova-cursor-ring {
+  .nova-brush-cursor {
     display: none !important;
   }
 }

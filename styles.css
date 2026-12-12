@@ -1205,56 +1205,6 @@ textarea {
   color: var(--emerald-deep);
 }
 
-/* Real Clinic Gallery */
-.clinic-gallery {
-  margin-top: 64px;
-  padding-top: 44px;
-  border-top: 1px solid var(--border);
-}
-
-.cg-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-  margin-bottom: 22px;
-}
-
-.cg-header p {
-  margin: 0;
-  color: var(--ink-muted);
-  font-size: 0.94rem;
-}
-
-.cg-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 22px;
-}
-
-.cg-card {
-  margin: 0;
-  background: var(--bg-white);
-  border: 1px solid var(--border);
-  border-radius: 22px;
-  overflow: hidden;
-  box-shadow: var(--shadow-card);
-}
-
-.cg-card img {
-  width: 100%;
-  height: 290px;
-  object-fit: cover;
-}
-
-.cg-card figcaption {
-  padding: 14px 18px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--emerald-deep);
-}
-
 .stories-footer {
   margin-top: 32px;
   text-align: center;
@@ -1947,7 +1897,6 @@ textarea {
   }
 
   .stories-grid,
-  .cg-grid,
   .doctor-highlights,
   .tm-details,
   .form-row {

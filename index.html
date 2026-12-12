@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Novadent Dental Clinic — Dr. Devyani Mahajan | Kothrud, Pune</title>
+  <meta
+    name="description"
+    content="Novadent Dental Clinic by Dr. Devyani Mahajan in Kothrud, Pune. Gentle, painless root canals, dental implants, cosmetic whitening, crowns, and family dentistry near Vanaj Metro."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Toast notification for subtle Easter egg clues & feedback -->
+  <div id="secret-toast" class="secret-toast" role="status" aria-live="polite"></div>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Novadent Dental Clinic Home">
+        <button
+          type="button"
+          id="secret-tooth-trigger"
+          class="brand-emblem"
+          aria-label="Novadent Tooth Emblem"
+          title="Novadent Dental Clinic"
+        >
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+              d="M14.2 7.5C10.4 7.5 7.5 10.7 7.5 14.9C7.5 19.6 9.8 22.8 10.9 27.6C11.6 30.8 12.6 33.2 14.4 33.2C16.1 33.2 16.9 29.7 17.8 26.8C18.4 24.9 19.1 24.2 20 24.2C20.9 24.2 21.6 24.9 22.2 26.8C23.1 29.7 23.9 33.2 25.6 33.2C27.4 33.2 28.4 30.8 29.1 27.6C30.2 22.8 32.5 19.6 32.5 14.9C32.5 10.7 29.6 7.5 25.8 7.5C23.4 7.5 21.7 8.9 20 8.9C18.3 8.9 16.6 7.5 14.2 7.5Z"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M27.5 4.5L28.3 6.7L30.5 7.5L28.3 8.3L27.5 10.5L26.7 8.3L24.5 7.5L26.7 6.7L27.5 4.5Z"
+              fill="#C49A5B"
+            />
+          </svg>
+        </button>
+        <div class="brand-text">
+          <span class="brand-name">NOVADENT</span>
+          <span class="brand-sub">Dr. Devyani Mahajan</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#care-finder">Care Finder</a>
+        <a href="#doctor">Dr. Devyani</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+917820948994" class="phone-pill" aria-label="Call Novadent Dental Clinic">
+          <span class="phone-dot"></span>
+          <span>+91 78209 48994</span>
+        </a>
+        <button type="button" class="btn btn-primary open-booking-btn">
+          Book Visit
+        </button>
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#care-finder">Care Finder</a>
+      <a href="#doctor">Dr. Devyani</a>
+      <a href="#visit">Visit &amp; Hours</a>
+      <button type="button" class="btn btn-primary open-booking-btn full-width">
+        Book Consultation
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill" id="clinic-status-pill">
+            <span class="status-indicator"></span>
+            <span id="clinic-status-text">Kothrud, Pune · Mon–Sat 10 AM–2 PM &amp; 5–8 PM</span>
+          </div>
+
+          <h1 class="hero-title">
+            Gentle precision.<br />
+            <em>Calm, radiant</em> smiles.
+          </h1>
+
+          <p class="hero-subtitle">
+            Welcome to <strong>Novadent Dental Clinic</strong> — a calm, hygiene-first studio led by
+            <strong>Dr. Devyani Mahajan</strong> in the heart of Kothrud, Pune. Thoughtful dentistry
+            crafted without rush, fear, or discomfort.
+          </p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-primary btn-lg open-booking-btn">
+              Request Consultation
+            </button>
+            <a href="#treatments" class="btn btn-outline btn-lg">
+              Explore Treatments
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">5.0 ★</span>
+              <span class="metric-label">Local Patient Rating</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">100%</span>
+              <span class="metric-label">Class-B Autoclave Sterility</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-value">2 min</span>
+              <span class="metric-label">From Vanaj Metro</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame">
+            <img
+              src="assets/clinic-sanctuary.jpg"
+              alt="Serene boutique dental lounge interior at Novadent Dental Clinic"
+              class="hero-image"
+            />
+            <div class="hero-frame-overlay"></div>
+          </div>
+
+          <div class="floating-card floating-card-top">
+            <div class="fc-icon">✦</div>
+            <div>
+              <p class="fc-title">Anxiety-Free Care</p>
+              <p class="fc-desc">Painless rotary &amp; gentle numbing protocols</p>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card-bottom">
+            <div class="fc-badge">Kothrud · Pune</div>
+            <p class="fc-title">Unhurried 1-on-1 Consults</p>
+            <p class="fc-desc">Clear X-rays, honest advice, zero surprises</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Editorial Trust Bar -->
+    <section class="trust-strip" aria-label="Clinic Highlights">
+      <div class="container trust-strip-inner">
+        <span>Painless Root Canals</span>
+        <span class="dot">✦</span>
+        <span>Dental Implants &amp; Bridges</span>
+        <span class="dot">✦</span>
+        <span>Ultrasonic Whitening</span>
+        <span class="dot">✦</span>
+        <span>Gentle Pediatric Care</span>
+        <span class="dot">✦</span>
+        <span>Custom Mouth Guards</span>
+      </div>
+    </section>
+
+    <!-- Philosophy ("Anti-Clinic" Sanctuary) -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container philosophy-grid">
+        <div class="philosophy-visual reveal">
+          <div class="editorial-photo-wrap">
+            <img
+              src="assets/editorial-care.jpg"
+              alt="Calm travertine and porcelain studio aesthetic at Novadent"
+              class="editorial-photo"
+            />
+          </div>
+          <div class="philosophy-note">
+            <span class="eyebrow">The Novadent Standard</span>
+            <p>“Every visit starts with listening — never a cold, rushed chair.”</p>
+          </div>
+        </div>
+
+        <div class="philosophy-content reveal">
+          <span class="eyebrow">01 · Our Philosophy</span>
+          <h2 class="section-title">Dentistry designed to feel like a quiet breath out.</h2>
+          <p class="section-lead">
+            Most people avoid the dentist because clinics feel loud, hurried, and clinical. At Novadent,
+            we pair modern clinical precision with warm neighborhood hospitality.
+          </p>
+
+          <div class="pillars-list">
+            <article class="pillar-item">
+              <div class="pillar-num">01</div>
+              <div>
+                <h3>Gentle, Pain-First Sensitivity</h3>
+                <p>
+                  Topical numbing gels, slow-delivery anesthesia, and modern rotary instruments ensure
+                  even root canals and extractions feel surprisingly calm.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-item">
+              <div class="pillar-num">02</div>
+              <div>
+                <h3>Transparent Treatment Planning</h3>
+                <p>
+                  Dr. Devyani walks you through every scan and option clearly — explaining what is urgent,
+                  what can wait, and exact costs upfront.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-item">
+              <div class="pillar-num">03</div>
+              <div>
+                <h3>Hospital-Grade Sterilization</h3>
+                <p>
+                  Individually pouched instruments, strict Class-B autoclaving, and spotless operatories
+                  for complete peace of mind for families and children.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Treatments -->
+    <section class="section treatments" id="treatments">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="eyebrow">02 · Curated Care</span>
+            <h2 class="section-title">Signature Dental Treatments</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter treatments">
+            <button type="button" class="filter-pill active" data-filter="all">All Care</button>
+            <button type="button" class="filter-pill" data-filter="restorative">Restorative</button>
+            <button type="button" class="filter-pill" data-filter="cosmetic">Cosmetic</button>
+            <button type="button" class="filter-pill" data-filter="family">Family &amp; Kids</button>
+          </div>
+        </div>
+
+        <div class="treatments-grid" id="treatments-grid">
+          <!-- Populated cleanly via app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Smile Care Finder -->
+    <section class="section care-finder" id="care-finder">
+      <div class="container">
+        <div class="finder-shell reveal">
+          <div class="finder-left">
+            <span class="eyebrow">03 · Interactive Guide</span>
+            <h2 class="section-title">Not sure which visit you need?</h2>
+            <p class="section-lead">
+              Select what you are noticing today. We will suggest the right consultation path and
+              show you what to expect at Novadent.
+            </p>
+
+            <div class="symptom-chips" id="symptom-chips" role="radiogroup" aria-label="Select your dental concern">
+              <button type="button" class="symptom-chip active" data-symptom="pain">
+                Toothache or Sensitivity
+              </button>
+              <button type="button" class="symptom-chip" data-symptom="bright">
+                Stains, Tartar or Dull Smile
+              </button>
+              <button type="button" class="symptom-chip" data-symptom="missing">
+                Missing or Cracked Tooth
+              </button>
+              <button type="button" class="symptom-chip" data-symptom="kids">
+                Child’s Dental Checkup
+              </button>
+              <button type="button" class="symptom-chip" data-symptom="guard">
+                Jaw Tension or Sports Guard
+              </button>
+            </div>
+          </div>
+
+          <div class="finder-card" id="finder-result-card" aria-live="polite">
+            <!-- Dynamically updated via app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet Dr. Devyani Mahajan -->
+    <section class="section doctor" id="doctor">
+      <div class="container doctor-grid">
+        <div class="doctor-portrait-card reveal">
+          <div class="portrait-frame">
+            <div class="portrait-monogram" aria-hidden="true">
+              <span>DM</span>
+            </div>
+            <div class="portrait-caption">
+              <span class="portrait-role">Lead Dentist &amp; Founder</span>
+              <h3>Dr. Devyani Mahajan</h3>
+              <p>Novadent Dental Clinic · Kothrud, Pune</p>
+            </div>
+          </div>
+          <div class="portrait-badge">
+            <span>✦</span>
+            <span>Gentle Family &amp; Restorative Dentistry</span>
+          </div>
+        </div>
+
+        <div class="doctor-content reveal">
+          <span class="eyebrow">04 · Meet Your Dentist</span>
+          <h2 class="section-title">Thoughtful hands, honest guidance, and lifelong smiles.</h2>
+          <p class="doctor-quote">
+            “A great dental appointment shouldn’t feel like something you have to ‘get through.’
+            When patients feel heard and unhurried, fear disappears — and healthy habits last for years.”
+          </p>
+          <p class="doctor-bio">
+            At <strong>Novadent Dental Clinic</strong>, Dr. Devyani Mahajan leads a patient-centered
+            practice built on gentle clinical technique and crystal-clear communication. Whether easing a
+            child through their first checkup, performing a calm root canal, or crafting natural crowns
+            and implants, every procedure is paced around your comfort.
+          </p>
+
+          <div class="doctor-highlights">
+            <div class="dh-item">
+              <span class="dh-label">Special Focus</span>
+              <span class="dh-value">Painless Endodontics, Implants &amp; Smile Aesthetics</span>
+            </div>
+            <div class="dh-item">
+              <span class="dh-label">Approach</span>
+              <span class="dh-value">Conservative, Tooth-Preserving Care</span>
+            </div>
+            <div class="dh-item">
+              <span class="dh-label">Languages</span>
+              <span class="dh-value">English · Marathi · Hindi</span>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary open-booking-btn">
+            Schedule with Dr. Devyani
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Stories -->
+    <section class="section stories" id="stories">
+      <div class="container">
+        <div class="stories-head reveal">
+          <span class="eyebrow">05 · Patient Words</span>
+          <h2 class="section-title">Trusted by families across Kothrud</h2>
+        </div>
+
+        <div class="stories-grid">
+          <article class="story-card reveal">
+            <div class="story-stars">★★★★★</div>
+            <p class="story-text">
+              “I walked in terrified of needing a root canal, and Dr. Devyani explained every single step
+              calmly. Truly painless experience and a spotless, peaceful clinic.”
+            </p>
+            <div class="story-author">
+              <span class="author-name">Ananya K.</span>
+              <span class="author-tag">Painless Root Canal · Kothrud</span>
+            </div>
+          </article>
+
+          <article class="story-card reveal">
+            <div class="story-stars">★★★★★</div>
+            <p class="story-text">
+              “Brought my 7-year-old son for his cavity checkup. Dr. Devyani was so patient and warm
+              that he actually looks forward to his follow-up visit!”
+            </p>
+            <div class="story-author">
+              <span class="author-name">Rohan &amp; Aarav P.</span>
+              <span class="author-tag">Pediatric Dentistry · Shastri Nagar</span>
+            </div>
+          </article>
+
+          <article class="story-card reveal">
+            <div class="story-stars">★★★★★</div>
+            <p class="story-text">
+              “Super convenient right near Vanaj Metro. Got ultrasonic scaling and teeth whitening done
+              before a family wedding — natural results and zero sensitivity.”
+            </p>
+            <div class="story-author">
+              <span class="author-name">Sneha M.</span>
+              <span class="author-tag">Scaling &amp; Whitening · Pune</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Kothrud Map Section -->
+    <section class="section visit" id="visit">
+      <div class="container">
+        <div class="visit-card reveal">
+          <div class="visit-info">
+            <span class="eyebrow eyebrow-light">06 · Visit Novadent</span>
+            <h2 class="section-title title-light">Easy to reach in Kothrud, Pune.</h2>
+
+            <div class="visit-details">
+              <div class="visit-block">
+                <span class="vb-label">Clinic Address</span>
+                <p>
+                  Ground Floor, Sharda Smriti Building,<br />
+                  Nanasaheb Dharmadhikari Road,<br />
+                  Opp. Gadhave Colony Kaman, Near Sai Sayaji CNG Pump,<br />
+                  Shastri Nagar, Kothrud, Pune, Maharashtra
+                </p>
+                <span class="landmark-chip">2 min walk from Vanaj Metro Station</span>
+              </div>
+
+              <div class="visit-block">
+                <span class="vb-label">Consultation Hours</span>
+                <div class="hours-grid">
+                  <span>Monday – Saturday</span>
+                  <span>10:00 AM – 2:00 PM &amp; 5:00 PM – 8:00 PM</span>
+                  <span>Sunday</span>
+                  <span>Closed</span>
+                </div>
+              </div>
+
+              <div class="visit-block">
+                <span class="vb-label">Direct Concierge</span>
+                <div class="contact-actions">
+                  <a href="tel:+917820948994" class="btn btn-gold">+91 78209 48994</a>
+                  <button type="button" class="btn btn-ghost-light open-booking-btn">
+                    Book Appointment
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stylized Interactive Kothrud Landmark Map -->
+          <div class="visit-map">
+            <div class="map-canvas">
+              <div class="map-road map-road-h"></div>
+              <div class="map-road map-road-v"></div>
+              <div class="map-landmark lm-metro">
+                <span class="lm-dot metro-dot"></span>
+                <span>Vanaj Metro Station</span>
+              </div>
+              <div class="map-landmark lm-cng">
+                <span class="lm-dot"></span>
+                <span>Sai Sayaji CNG Pump</span>
+              </div>
+              <div class="map-landmark lm-kaman">
+                <span class="lm-dot"></span>
+                <span>Gadhave Colony Kaman</span>
+              </div>
+              <div class="map-pin">
+                <div class="pin-pulse"></div>
+                <div class="pin-badge">
+                  <strong>NOVADENT</strong>
+                  <span>Sharda Smriti Bldg</span>
+                </div>
+              </div>
+              <span class="road-label">Nanasaheb Dharmadhikari Rd · Shastri Nagar</span>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Novadent+Dental+Clinic+Sharda+Smriti+Building+Shastri+Nagar+Kothrud+Pune"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-link"
+            >
+              Open Directions in Google Maps →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Concierge Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>NOVADENT DENTAL CLINIC</strong>
+        <span>Dr. Devyani Mahajan · Kothrud, Pune</span>
+      </div>
+      <div class="footer-links">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#care-finder">Care Finder</a>
+        <a href="#visit">Location</a>
+      </div>
+      <div class="footer-meta">
+        <span>© <span id="year"></span> Novadent Dental Clinic</span>
+        <button
+          type="button"
+          id="secret-footer-hint"
+          class="secret-sparkle-btn"
+          title="Psst... tap the NovaDent tooth logo 5 times or type 'smile'!"
+          aria-label="Secret Hint"
+        >
+          ✦
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Treatment Detail Modal -->
+  <div id="treatment-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="tm-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="treatment-modal" aria-label="Close">×</button>
+      <span class="eyebrow" id="tm-category">Treatment</span>
+      <h3 id="tm-title" class="modal-title"></h3>
+      <p id="tm-desc" class="modal-lead"></p>
+      <div class="tm-details">
+        <div class="tm-box">
+          <h4>What to Expect</h4>
+          <ul id="tm-steps"></ul>
+        </div>
+        <div class="tm-box tm-comfort">
+          <h4>Comfort Promise</h4>
+          <p id="tm-comfort"></p>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="tm-book-btn">Book This Treatment</button>
+        <button type="button" class="btn btn-outline" data-close-modal="treatment-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Appointment Booking Modal -->
+  <div id="booking-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="bm-title">
+    <div class="modal-card booking-card">
+      <button type="button" class="modal-close" data-close-modal="booking-modal" aria-label="Close">×</button>
+      <span class="eyebrow">Concierge Scheduling</span>
+      <h3 id="bm-title" class="modal-title">Book with Dr. Devyani Mahajan</h3>
+      <p class="modal-lead">
+        Choose your preferred session in Kothrud. Mon–Sat: 10 AM–2 PM &amp; 5 PM–8 PM.
+      </p>
+
+      <form id="booking-form" class="booking-form">
+        <div class="form-row">
+          <label>
+            Patient Name
+            <input type="text" id="bk-name" required placeholder="e.g. Aditi Kulkarni" />
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" id="bk-phone" required placeholder="+91 98XXX XXXXX" />
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Treatment Interest
+            <select id="bk-treatment">
+              <option value="General Checkup & Consultation">General Checkup &amp; Consultation</option>
+              <option value="Painless Root Canal Therapy">Painless Root Canal Therapy</option>
+              <option value="Dental Implants & Bridges">Dental Implants &amp; Bridges</option>
+              <option value="Scaling & Teeth Whitening">Scaling &amp; Teeth Whitening</option>
+              <option value="Crowns & Cosmetic Smile Care">Crowns &amp; Cosmetic Smile Care</option>
+              <option value="Pediatric Dentistry">Pediatric Dentistry</option>
+              <option value="Extractions & Custom Mouth Guards">Extractions &amp; Custom Mouth Guards</option>
+            </select>
+          </label>
+          <label>
+            Preferred Date
+            <input type="date" id="bk-date" required />
+          </label>
+        </div>
+
+        <div class="form-group">
+          <span class="field-label">Preferred Session</span>
+          <div class="session-toggle">
+            <label class="session-option">
+              <input type="radio" name="session" value="Morning (10:00 AM – 2:00 PM)" checked />
+              <span>Morning · 10 AM – 2 PM</span>
+            </label>
+            <label class="session-option">
+              <input type="radio" name="session" value="Evening (5:00 PM – 8:00 PM)" />
+              <span>Evening · 5 PM – 8 PM</span>
+            </label>
+          </div>
+        </div>
+
+        <label>
+          Any Anxiety or Notes (Optional)
+          <textarea id="bk-notes" rows="2" placeholder="e.g. Sensitive upper molar, first-time visit..."></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary full-width">
+          Prepare Appointment Request
+        </button>
+      </form>
+
+      <div id="booking-confirmation" class="booking-confirmation" hidden>
+        <div class="confirm-badge">✦ Request Ready</div>
+        <h4>Thank you, <span id="conf-name"></span>!</h4>
+        <p id="conf-summary"></p>
+        <div class="confirm-actions">
+          <a id="conf-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Send via WhatsApp (+91 78209 48994)
+          </a>
+          <a href="tel:+917820948994" class="btn btn-outline">
+            Call Clinic Directly
+          </a>
+        </div>
+        <button type="button" id="conf-reset" class="text-link">Schedule another visit</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HIDDEN MINI-GAME MODAL: NovaSpark: Enamel Defender -->
+  <div id="game-modal" class="game-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="gm-title">
+    <div class="game-shell">
+      <div class="game-header">
+        <div>
+          <span class="game-pill">✦ Secret Arcade Unlocked</span>
+          <h3 id="gm-title">NovaSpark: Enamel Defender</h3>
+        </div>
+        <div class="game-controls-top">
+          <button type="button" id="game-mute-btn" class="game-icon-btn" aria-label="Toggle Sound" title="Toggle Sound">
+            🔊
+          </button>
+          <button type="button" id="game-close-btn" class="game-icon-btn" aria-label="Close Game" title="Close">
+            ×
+          </button>
+        </div>
+      </div>
+
+      <div class="game-hud">
+        <div class="hud-stat">
+          <span class="hud-label">Score</span>
+          <strong id="hud-score">0</strong>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">Combo</span>
+          <strong id="hud-combo">1×</strong>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">Best</span>
+          <strong id="hud-best">0</strong>
+        </div>
+        <div class="hud-stat">
+          <span class="hud-label">Enamel</span>
+          <strong id="hud-lives">🦷🦷🦷</strong>
+        </div>
+      </div>
+
+      <div class="game-stage-wrap">
+        <canvas id="nova-game-canvas" width="520" height="420" aria-label="NovaSpark Enamel Defender Game Canvas"></canvas>
+
+        <!-- Start / Game Over Overlay -->
+        <div id="game-overlay" class="game-overlay">
+          <div class="overlay-card" id="overlay-start">
+            <div class="overlay-icon">🦷✦</div>
+            <h4>Protect the Pearly Smile!</h4>
+            <p>
+              Glide your <strong>Sonic Brush</strong> to sweep away falling <em>Sugar Bugs</em>,
+              <em>Caramel Blobs</em>, and <em>Acid Drops</em> before they reach the enamel!
+              Catch <strong>Mint Sparkles</strong> &amp; <strong>Fluoride Shields</strong> for bonus combos.
+            </p>
+            <p class="overlay-controls">Move with Mouse, Touch Drag, or ← → / A D keys</p>
+            <button type="button" id="game-start-btn" class="btn btn-gold">
+              Start Brushing!
+            </button>
+          </div>
+
+          <div class="overlay-card" id="overlay-gameover" hidden>
+            <div class="overlay-icon">🏆</div>
+            <h4 id="go-rank-title">Cavity Crusader!</h4>
+            <p id="go-score-line">Final Score: 0</p>
+            <div class="perk-box" id="go-perk-box">
+              <span>Secret Clinic Note:</span>
+              <strong id="go-perk-text">Show your high score at Novadent Kothrud for a smile high-five!</strong>
+            </div>
+            <div class="overlay-btns">
+              <button type="button" id="game-restart-btn" class="btn btn-gold">Play Again</button>
+              <button type="button" id="game-book-btn" class="btn btn-ghost-light">Book Real Checkup</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

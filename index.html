@@ -143,9 +143,9 @@
             </div>
           </div>
 
-          <!-- Subtle Architectural Enamel Strip (Passive Brush Interaction) -->
+          <!-- Subtle Architectural Enamel Strip (Passive Discovery) -->
           <div class="enamel-strip" id="enamel-strip" aria-label="Decorative porcelain smile ornament">
-            <span class="enamel-label">Morning Chai Polish</span>
+            <span class="enamel-label">Natural Shade</span>
             <div class="enamel-tiles" id="enamel-tiles"></div>
           </div>
         </div>
@@ -217,6 +217,7 @@
             we pair modern clinical precision with warm neighborhood hospitality.
           </p>
 
+          <span class="swipe-hint" aria-hidden="true">Swipe pillars →</span>
           <div class="pillars-list">
             <article class="pillar-item">
               <div class="pillar-num">01</div>
@@ -387,6 +388,7 @@
         <div class="stories-head reveal">
           <span class="eyebrow">05 · Verified Google Reviews (5.0 ★ · 35+ Reviews)</span>
           <h2 class="section-title">Trusted by families across Kothrud</h2>
+          <span class="swipe-hint" aria-hidden="true">Swipe reviews →</span>
         </div>
 
         <div class="stories-grid">
@@ -554,11 +556,11 @@
         <div class="form-row">
           <label>
             Patient Name
-            <input type="text" id="bk-name" required placeholder="e.g. Aditi Kulkarni" />
+            <input type="text" id="bk-name" autocomplete="name" required placeholder="e.g. Aditi Kulkarni" />
           </label>
           <label>
             Phone Number
-            <input type="tel" id="bk-phone" required placeholder="+91 98XXX XXXXX" />
+            <input type="tel" id="bk-phone" inputmode="tel" autocomplete="tel" required placeholder="+91 98XXX XXXXX" />
           </label>
         </div>
 
@@ -622,6 +624,76 @@
         <button type="button" id="conf-reset" class="text-link">Schedule another visit</button>
       </div>
     </div>
+  </div>
+
+  <!-- Mobile Sticky Thumb Dock (phones & small tablets) -->
+  <nav class="mobile-dock" aria-label="Quick Mobile Navigation">
+    <a href="#treatments" class="dock-item" data-section="treatments">
+      <span class="dock-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3L14.2 9.8L21 12L14.2 14.2L12 21L9.8 14.2L3 12L9.8 9.8L12 3Z" />
+        </svg>
+      </span>
+      <span>Care</span>
+    </a>
+    <a
+      href="https://wa.me/917820948994?text=Hello%20Dr.%20Devyani%20/%20Novadent%20Dental%20Clinic,%20I%20would%20like%20to%20enquire%20about%20an%20appointment."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="dock-item"
+    >
+      <span class="dock-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 11.8A8.5 8.5 0 0 1 8.1 19.3L3.5 20.5L4.8 16.1A8.5 8.5 0 1 1 20.5 11.8Z" />
+          <path d="M9.6 9.2C9.8 8.7 10.1 8.7 10.4 8.7H11C11.2 8.7 11.4 8.8 11.5 9.1L12 10.3C12.1 10.6 12 10.8 11.8 11L11.3 11.5C11.8 12.4 12.6 13.2 13.5 13.7L14 13.2C14.2 13 14.4 12.9 14.7 13L15.9 13.5C16.2 13.6 16.3 13.8 16.3 14V14.6C16.3 15 15.8 15.5 15.2 15.6C14 15.8 12.3 15 10.9 13.6C9.5 12.2 8.8 10.6 9.6 9.2Z" />
+        </svg>
+      </span>
+      <span>WhatsApp</span>
+    </a>
+    <button type="button" class="dock-cta open-booking-btn">
+      Book Visit
+    </button>
+    <a href="tel:+917820948994" class="dock-item">
+      <span class="dock-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92V19.92C22 20.47 21.55 20.92 21 20.92C11.61 20.92 4 13.31 4 3.92C4 3.37 4.45 2.92 5 2.92H8C8.55 2.92 9 3.37 9 3.92C9 5.17 9.2 6.38 9.57 7.5C9.68 7.83 9.59 8.2 9.33 8.46L7.6 10.19C9.04 13.02 11.35 15.33 14.18 16.77L15.91 15.04C16.17 14.78 16.54 14.69 16.87 14.8C17.99 15.17 19.2 15.37 20.45 15.37C21 15.37 21.45 15.82 21.45 16.37L22 16.92Z" />
+        </svg>
+      </span>
+      <span>Call</span>
+    </a>
+    <a href="#visit" class="dock-item" data-section="visit">
+      <span class="dock-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21C16 17 19 13.4 19 9.5A7 7 0 1 0 5 9.5C5 13.4 8 17 12 21Z" />
+          <circle cx="12" cy="9.5" r="2.5" />
+        </svg>
+      </span>
+      <span>Map</span>
+    </a>
+  </nav>
+
+  <!-- Contextual Toothbrush Cursor (visible only while brushing the Morning Chai Polish teeth) -->
+  <div class="enamel-brush-cursor" id="enamel-brush-cursor" aria-hidden="true">
+    <svg width="56" height="32" viewBox="0 0 56 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Distinct Toothbrush Bristle Tufts (pointing down-left to contact the tooth) -->
+      <rect x="4" y="13" width="2.4" height="9" rx="1.2" fill="#FFFFFF" stroke="#123831" stroke-width="0.8" />
+      <rect x="7.4" y="13" width="2.4" height="9.5" rx="1.2" fill="#5CE1B8" stroke="#123831" stroke-width="0.8" />
+      <rect x="10.8" y="13" width="2.4" height="9.5" rx="1.2" fill="#FFFFFF" stroke="#123831" stroke-width="0.8" />
+      <rect x="14.2" y="13" width="2.4" height="9.5" rx="1.2" fill="#5CE1B8" stroke="#123831" stroke-width="0.8" />
+      <rect x="17.6" y="13" width="2.4" height="9" rx="1.2" fill="#FFFFFF" stroke="#123831" stroke-width="0.8" />
+      <!-- Flat Brush Head Backing -->
+      <rect x="3" y="8.5" width="18" height="5" rx="2.5" fill="#FAF7F2" stroke="#123831" stroke-width="1.4" />
+      <!-- Curved Neck + Contoured Emerald & Gold Handle -->
+      <path
+        d="M20.5 11H28C31 11 32.5 8.5 36.5 8.5H50.5C52.5 8.5 54 9.8 54 11.5C54 13.2 52.5 14.5 50.5 14.5H36.5C32.5 14.5 31 12.2 28 12.2H20.5"
+        fill="#123831"
+        stroke="#123831"
+        stroke-width="1"
+        stroke-linejoin="round"
+      />
+      <!-- Brushed Gold Grip Accent -->
+      <rect x="37" y="10.3" width="12" height="2.4" rx="1.2" fill="#C49A5B" />
+    </svg>
   </div>
 
   <script src="app.js"></script>

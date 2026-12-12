@@ -397,12 +397,22 @@ function renderTreatmentsAtelier() {
     const prev = list[(currentIdx - 1 + list.length) % list.length];
     activeTreatmentId = prev.id;
     renderTreatmentsAtelier();
+    document.querySelector(".ledger-item.is-active")?.scrollIntoView({
+      behavior: "smooth",
+      inline: "center",
+      block: "nearest",
+    });
   });
 
   document.getElementById("stage-next-btn")?.addEventListener("click", () => {
     const next = list[(currentIdx + 1) % list.length];
     activeTreatmentId = next.id;
     renderTreatmentsAtelier();
+    document.querySelector(".ledger-item.is-active")?.scrollIntoView({
+      behavior: "smooth",
+      inline: "center",
+      block: "nearest",
+    });
   });
 }
 
@@ -599,6 +609,28 @@ document.addEventListener("DOMContentLoaded", () => {
     reveals.forEach((el) => io.observe(el));
   } else {
     reveals.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  // Mobile Dock Active Section Highlighting
+  const dockLinks = Array.from(document.querySelectorAll(".mobile-dock [data-section]"));
+  if ("IntersectionObserver" in window && dockLinks.length) {
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            dockLinks.forEach((link) => {
+              link.classList.toggle("is-active", link.dataset.section === id);
+            });
+          }
+        });
+      },
+      { rootMargin: "-35% 0px -45% 0px" }
+    );
+    dockLinks.forEach((link) => {
+      const target = document.getElementById(link.dataset.section);
+      if (target) sectionObserver.observe(target);
+    });
   }
 });
 

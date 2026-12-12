@@ -1514,172 +1514,134 @@ textarea {
 }
 
 /* ==========================================================================
-   Hidden Mini-Game Arcade Styles
+   Passive Enamel Polish & Editorial Aura Cursor
    ========================================================================== */
-.game-shell {
-  width: min(580px, 100%);
-  background: linear-gradient(170deg, #102f29 0%, #0b201c 100%);
-  color: var(--bg-ivory);
-  border-radius: 26px;
-  border: 1px solid rgba(196, 154, 91, 0.45);
-  padding: 22px;
-  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.5);
+.polish-counter {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--emerald-mid);
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-sand);
+  transition: background 0.3s ease, color 0.3s ease;
 }
 
-.game-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 14px;
+.polish-counter.is-complete {
+  background: var(--gold-soft);
+  color: var(--emerald-deep);
 }
 
-.game-pill {
-  display: inline-block;
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--gold);
-  font-weight: 700;
-}
-
-.game-header h3 {
-  font-family: var(--font-serif);
-  margin: 4px 0 0;
-  font-size: 1.45rem;
-  font-weight: 500;
-}
-
-.game-controls-top {
-  display: flex;
-  gap: 8px;
-}
-
-.game-icon-btn {
-  width: 36px;
-  height: 36px;
-  border-radius: 12px;
-  border: 1px solid rgba(250, 247, 242, 0.22);
-  background: rgba(250, 247, 242, 0.08);
-  color: var(--bg-ivory);
-  cursor: pointer;
-  font-size: 1.05rem;
-  display: grid;
-  place-items: center;
-}
-
-.game-hud {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
-  margin-bottom: 14px;
-}
-
-.hud-stat {
-  background: rgba(250, 247, 242, 0.07);
-  border: 1px solid rgba(250, 247, 242, 0.12);
-  border-radius: 12px;
-  padding: 8px 10px;
-  text-align: center;
-}
-
-.hud-label {
-  display: block;
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: rgba(250, 247, 242, 0.65);
-}
-
-.hud-stat strong {
-  font-size: 1.05rem;
-  color: var(--gold);
-}
-
-.game-stage-wrap {
-  position: relative;
-  border-radius: 18px;
-  overflow: hidden;
-  border: 1px solid rgba(250, 247, 242, 0.18);
-  background: #0a1b18;
-}
-
-#nova-game-canvas {
-  display: block;
-  width: 100%;
-  height: auto;
-  touch-action: none;
-  cursor: ew-resize;
-}
-
-.game-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(9, 25, 22, 0.84);
-  backdrop-filter: blur(5px);
-  display: grid;
-  place-items: center;
-  padding: 20px;
-}
-
-.game-overlay[hidden] {
-  display: none;
-}
-
-.overlay-card {
-  text-align: center;
-  max-width: 390px;
-}
-
-.overlay-card[hidden] {
-  display: none;
-}
-
-.overlay-icon {
-  font-size: 2.2rem;
-  margin-bottom: 8px;
-}
-
-.overlay-card h4 {
-  font-family: var(--font-serif);
-  font-size: 1.45rem;
-  margin: 0 0 10px;
-}
-
-.overlay-card p {
-  font-size: 0.9rem;
-  color: rgba(250, 247, 242, 0.85);
-  margin: 0 0 12px;
-}
-
-.overlay-controls {
-  font-size: 0.78rem !important;
-  color: var(--gold) !important;
-}
-
-.perk-box {
-  background: rgba(196, 154, 91, 0.14);
-  border: 1px solid rgba(196, 154, 91, 0.45);
-  border-radius: 14px;
-  padding: 12px 14px;
-  margin: 14px 0 18px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  font-size: 0.84rem;
-}
-
-.perk-box span {
-  color: var(--gold);
-  font-size: 0.74rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-}
-
-.overlay-btns {
-  display: flex;
-  flex-wrap: wrap;
+.polish-spot {
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
-  gap: 10px;
+  width: 22px;
+  height: 22px;
+  margin-left: 8px;
+  border-radius: 50%;
+  font-size: 0.78rem;
+  color: rgba(18, 56, 49, 0.28);
+  background: rgba(18, 56, 49, 0.05);
+  vertical-align: middle;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.4s ease, background 0.4s ease, box-shadow 0.4s ease;
+  user-select: none;
+}
+
+.visit .polish-spot {
+  color: rgba(250, 247, 242, 0.25);
+  background: rgba(250, 247, 242, 0.07);
+}
+
+.polish-spot.is-polished {
+  color: var(--gold);
+  background: rgba(196, 154, 91, 0.16);
+  transform: scale(1.18) rotate(18deg);
+  box-shadow: 0 0 14px rgba(196, 154, 91, 0.35);
+}
+
+.sparkle-mote {
+  position: fixed;
+  pointer-events: none;
+  z-index: 150;
+  font-size: 10px;
+  color: var(--gold);
+  transform: translate(-50%, -50%);
+  animation: moteFade 0.65s ease-out forwards;
+}
+
+@keyframes moteFade {
+  0% {
+    opacity: 0.85;
+    transform: translate(-50%, -50%) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, calc(-50% - 14px)) scale(1.3);
+  }
+}
+
+/* Custom Desktop Aura Cursor (fine pointers only) */
+.nova-cursor-dot,
+.nova-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 200;
+  opacity: 0;
+  transform: translate3d(-100px, -100px, 0);
+  transition: opacity 0.25s ease, width 0.22s ease, height 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+}
+
+.nova-cursor-dot {
+  width: 7px;
+  height: 7px;
+  margin: -3.5px 0 0 -3.5px;
+  border-radius: 50%;
+  background: var(--emerald-deep);
+}
+
+.nova-cursor-ring {
+  width: 30px;
+  height: 30px;
+  margin: -15px 0 0 -15px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(196, 154, 91, 0.75);
+  background: rgba(196, 154, 91, 0.04);
+}
+
+body.has-nova-cursor,
+body.has-nova-cursor a,
+body.has-nova-cursor button {
+  cursor: none;
+}
+
+body.has-nova-cursor .nova-cursor-dot,
+body.has-nova-cursor .nova-cursor-ring {
+  opacity: 1;
+}
+
+.nova-cursor-ring.is-hovering {
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  border-color: var(--gold);
+  background: rgba(196, 154, 91, 0.12);
+}
+
+.nova-cursor-dot.is-hovering {
+  background: var(--gold);
+}
+
+.nova-cursor-ring.is-pressed {
+  transform: scale(0.86);
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .nova-cursor-dot,
+  .nova-cursor-ring {
+    display: none !important;
+  }
 }
 
 /* Reveal Animations */
@@ -1744,9 +1706,5 @@ textarea {
   .visit-card,
   .modal-card {
     padding: 26px 20px;
-  }
-
-  .game-hud {
-    grid-template-columns: repeat(2, 1fr);
   }
 }

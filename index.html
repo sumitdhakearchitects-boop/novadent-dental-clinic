@@ -507,15 +507,7 @@
       </div>
       <div class="footer-meta">
         <span>© <span id="year"></span> Novadent Dental Clinic</span>
-        <button
-          type="button"
-          id="secret-footer-hint"
-          class="secret-sparkle-btn"
-          title="Psst... tap the NovaDent tooth logo 5 times or type 'smile'!"
-          aria-label="Secret Hint"
-        >
-          ✦
-        </button>
+        <span class="polish-counter" id="polish-counter" title="Ambient enamel sparkles discovered while browsing">✦ 0/6</span>
       </div>
     </div>
   </footer>
@@ -626,81 +618,11 @@
     </div>
   </div>
 
-  <!-- HIDDEN MINI-GAME MODAL: NovaSpark: Enamel Defender -->
-  <div id="game-modal" class="game-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="gm-title">
-    <div class="game-shell">
-      <div class="game-header">
-        <div>
-          <span class="game-pill">✦ Secret Arcade Unlocked</span>
-          <h3 id="gm-title">NovaSpark: Enamel Defender</h3>
-        </div>
-        <div class="game-controls-top">
-          <button type="button" id="game-mute-btn" class="game-icon-btn" aria-label="Toggle Sound" title="Toggle Sound">
-            🔊
-          </button>
-          <button type="button" id="game-close-btn" class="game-icon-btn" aria-label="Close Game" title="Close">
-            ×
-          </button>
-        </div>
-      </div>
-
-      <div class="game-hud">
-        <div class="hud-stat">
-          <span class="hud-label">Score</span>
-          <strong id="hud-score">0</strong>
-        </div>
-        <div class="hud-stat">
-          <span class="hud-label">Combo</span>
-          <strong id="hud-combo">1×</strong>
-        </div>
-        <div class="hud-stat">
-          <span class="hud-label">Best</span>
-          <strong id="hud-best">0</strong>
-        </div>
-        <div class="hud-stat">
-          <span class="hud-label">Enamel</span>
-          <strong id="hud-lives">🦷🦷🦷</strong>
-        </div>
-      </div>
-
-      <div class="game-stage-wrap">
-        <canvas id="nova-game-canvas" width="520" height="420" aria-label="NovaSpark Enamel Defender Game Canvas"></canvas>
-
-        <!-- Start / Game Over Overlay -->
-        <div id="game-overlay" class="game-overlay">
-          <div class="overlay-card" id="overlay-start">
-            <div class="overlay-icon">🦷✦</div>
-            <h4>Protect the Pearly Smile!</h4>
-            <p>
-              Glide your <strong>Sonic Brush</strong> to sweep away falling <em>Sugar Bugs</em>,
-              <em>Caramel Blobs</em>, and <em>Acid Drops</em> before they reach the enamel!
-              Catch <strong>Mint Sparkles</strong> &amp; <strong>Fluoride Shields</strong> for bonus combos.
-            </p>
-            <p class="overlay-controls">Move with Mouse, Touch Drag, or ← → / A D keys</p>
-            <button type="button" id="game-start-btn" class="btn btn-gold">
-              Start Brushing!
-            </button>
-          </div>
-
-          <div class="overlay-card" id="overlay-gameover" hidden>
-            <div class="overlay-icon">🏆</div>
-            <h4 id="go-rank-title">Cavity Crusader!</h4>
-            <p id="go-score-line">Final Score: 0</p>
-            <div class="perk-box" id="go-perk-box">
-              <span>Secret Clinic Note:</span>
-              <strong id="go-perk-text">Show your high score at Novadent Kothrud for a smile high-five!</strong>
-            </div>
-            <div class="overlay-btns">
-              <button type="button" id="game-restart-btn" class="btn btn-gold">Play Again</button>
-              <button type="button" id="game-book-btn" class="btn btn-ghost-light">Book Real Checkup</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+  <!-- Custom Desktop Aura Cursor -->
+  <div class="nova-cursor-dot" id="nova-cursor-dot" aria-hidden="true"></div>
+  <div class="nova-cursor-ring" id="nova-cursor-ring" aria-hidden="true"></div>
 
   <script src="app.js"></script>
-  <script src="game.js"></script>
+  <script src="passive-polish.js"></script>
 </body>
 </html>

@@ -1610,70 +1610,8 @@ textarea {
   }
 }
 
-/* Sculpted Toothbrush Cursor (Desktop fine pointers only) */
-.nova-brush-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  pointer-events: none;
-  z-index: 220;
-  opacity: 0;
-  margin: -6px 0 0 -5px;
-  transform: translate3d(-100px, -100px, 0);
-  filter: drop-shadow(0 6px 10px rgba(18, 56, 49, 0.18));
-  transition: opacity 0.2s ease;
-}
-
-.nova-brush-cursor svg {
-  display: block;
-  transform-origin: 6px 6px;
-  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.nova-brush-cursor .brush-halo {
-  transition: r 0.2s ease, fill 0.2s ease;
-}
-
-body.has-nova-cursor,
-body.has-nova-cursor a,
-body.has-nova-cursor button {
-  cursor: none;
-}
-
-body.has-nova-cursor input,
-body.has-nova-cursor textarea,
-body.has-nova-cursor select {
-  cursor: text;
-}
-
-body.has-nova-cursor .nova-brush-cursor {
-  opacity: 1;
-}
-
-body.has-nova-cursor .nova-brush-cursor.is-hidden-on-input {
-  opacity: 0;
-}
-
-.nova-brush-cursor.is-hovering svg {
-  transform: rotate(-10deg) scale(1.1);
-}
-
-.nova-brush-cursor.is-hovering .brush-halo {
-  fill: rgba(196, 154, 91, 0.34);
-}
-
-.nova-brush-cursor.is-scrubbing svg {
-  transform: rotate(-20deg) scale(1.06);
-}
-
-.nova-brush-cursor.is-pressed svg {
-  transform: rotate(8deg) scale(0.94);
-}
-
-@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
-  .nova-brush-cursor {
-    display: none !important;
-  }
+.enamel-tile {
+  cursor: pointer;
 }
 
 /* Reveal Animations */

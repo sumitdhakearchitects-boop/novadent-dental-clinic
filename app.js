@@ -7,20 +7,20 @@ const TREATMENTS = [
     id: "rct",
     category: "restorative",
     tag: "Endodontics",
-    duration: "30–45 min",
-    comfortTag: "Topical + Silent Rotary",
+    duration: "30 to 45 min",
+    comfortTag: "Gentle Numbing & Quiet Rotary",
     title: "Painless Root Canal Therapy",
     shortPromise: "Save natural teeth comfortably without lingering ache",
     summary:
-      "Calm, rotary endodontic care designed to save natural teeth and relieve deep toothaches without discomfort.",
+      "Calm rotary endodontic care designed to save natural teeth and relieve deep toothaches without discomfort.",
     bookingName: "Painless Root Canal Therapy",
     steps: [
-      "Digital X-ray assessment & gentle topical numbing gel",
+      "Digital radiograph assessment and gentle topical numbing gel",
       "Precision rotary cleaning with quiet instruments",
-      "Biocompatible sealing & protective crown planning",
+      "Biocompatible sealing and protective crown planning",
     ],
     comfort:
-      "We wait until complete numbness is confirmed and check in throughout — most patients relax comfortably.",
+      "We wait until complete numbness is confirmed and check in throughout so most patients relax comfortably.",
     svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M21 12C14.5 12 10 17 10 24C10 31.5 14 36.5 16 44C17.2 48.5 19 52 22 52C24.8 52 26 46 27.5 41.5C28.5 38.5 30 37.5 32 37.5C34 37.5 35.5 38.5 36.5 41.5C38 46 39.2 52 42 52C45 52 46.8 48.5 48 44C50 36.5 54 31.5 54 24C54 17 49.5 12 43 12C39 12 36 14.5 32 14.5C28 14.5 25 12 21 12Z" stroke="#FAF7F2" stroke-width="2" stroke-linejoin="round"/>
       <path d="M25 24C25 29 22.5 38 22 47" stroke="#C49A5B" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
@@ -35,17 +35,17 @@ const TREATMENTS = [
     duration: "Ceramic · Zirconia · PFM",
     comfortTag: "Natural Bite Match",
     title: "Dental Implants, Crowns & Dentures",
-    shortPromise: "Permanent implants, bridges & custom-matched crowns",
+    shortPromise: "Permanent implants, bridges & tailored crowns",
     summary:
-      "Permanent implants, ceramic/zirconia/PFM crowns, fixed bridges, and comfortable custom dentures matched to your bite.",
+      "Permanent implants, ceramic, zirconia or PFM crowns, fixed bridges, and comfortable dentures matched to your bite.",
     bookingName: "Dental Implants, Crowns & Dentures",
     steps: [
-      "Detailed bite & bone evaluation with digital X-rays",
+      "Detailed bite and bone evaluation with digital radiographs",
       "Transparent guidance on ceramic, zirconia, PFM, or implants",
-      "Natural shade matching & smooth bite calibration",
+      "Natural shade matching and smooth bite calibration",
     ],
     comfort:
-      "Minimally invasive planning and honest material guidance tailored to your chewing load and budget.",
+      "Careful planning and honest material guidance tailored to your chewing comfort and budget.",
     svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M20 13C16 13 14 17 14 21C14 25.5 17 28 22 28H42C47 28 50 25.5 50 21C50 17 48 13 44 13C39.5 13 36.5 15 32 15C27.5 15 24.5 13 20 13Z" fill="rgba(250,247,242,0.14)" stroke="#FAF7F2" stroke-width="2"/>
       <rect x="26" y="28" width="12" height="6" rx="1.5" stroke="#C49A5B" stroke-width="1.8"/>
@@ -57,20 +57,20 @@ const TREATMENTS = [
     id: "whitening",
     category: "cosmetic",
     tag: "Cosmetic & Hygiene",
-    duration: "35–45 min",
-    comfortTag: "Sensitivity-Safe",
+    duration: "35 to 45 min",
+    comfortTag: "Gentle on Sensitivity",
     title: "Scaling, Polishing & Whitening",
-    shortPromise: "Lift chai/coffee stains & refresh gums gently",
+    shortPromise: "Lift coffee & tea stains while refreshing gums",
     summary:
-      "Gentle ultrasonic tartar removal and enamel-safe brightening that lifts coffee, tea, and everyday stains naturally.",
+      "Gentle ultrasonic tartar removal and brightening care that lifts coffee, tea, and everyday stains naturally.",
     bookingName: "Scaling, Polishing & Teeth Whitening",
     steps: [
-      "Warm-water ultrasonic scaling to refresh gums",
+      "Warm water ultrasonic scaling to refresh gums",
       "Smooth stain polishing for a silky enamel feel",
-      "Sensitivity-safe brightening tailored to your natural shade",
+      "Brightening care tailored to your natural shade and sensitivity",
     ],
     comfort:
-      "Desensitizing mineral finish leaves teeth bright and comfortable — never chalky or overly sensitive.",
+      "A soothing mineral finish leaves teeth bright and comfortable, never chalky or overly sensitive.",
     svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M22 16C16.5 16 13 20.5 13 26.5C13 33 17 37.5 18.8 44C19.8 47.6 21 50 23.5 50C26 50 27 45 28.4 41.2C29.4 38.6 30.6 37.8 32 37.8C33.4 37.8 34.6 38.6 35.6 41.2C37 45 38 50 40.5 50C43 50 44.2 47.6 45.2 44C47 37.5 51 33 51 26.5C51 20.5 47.5 16 42 16C38.5 16 35.5 18 32 18C28.5 18 25.5 16 22 16Z" stroke="#FAF7F2" stroke-width="2"/>
       <path d="M47 10L48.6 14.4L53 16L48.6 17.6L47 22L45.4 17.6L41 16L45.4 14.4L47 10Z" fill="#C49A5B"/>
@@ -81,20 +81,20 @@ const TREATMENTS = [
     id: "bonding",
     category: "cosmetic",
     tag: "Cosmetic",
-    duration: "30–40 min",
+    duration: "30 to 40 min",
     comfortTag: "Minimally Invasive",
     title: "Cosmetic Bonding & Smile Makeovers",
-    shortPromise: "Seamless tooth-colored repair for chips & gaps",
+    shortPromise: "Seamless natural repair for chips & gaps",
     summary:
-      "Tooth-colored composite fillings, gap closure, and chip repair using minimally invasive aesthetic bonding.",
+      "Natural shade composite fillings, gap closure, and chip repair using conservative aesthetic bonding.",
     bookingName: "Cosmetic Bonding & Smile Makeovers",
     steps: [
       "Conservative tooth preparation preserving healthy enamel",
       "Accurate shade mapping in natural daylight",
-      "Micro-polishing for a seamless, natural luster",
+      "Fine polishing for a seamless, natural luster",
     ],
     comfort:
-      "Quick, comfortable aesthetic touch-ups designed to enhance your natural smile without over-treatment.",
+      "Quick, comfortable aesthetic refinements designed to enhance your natural smile without over treatment.",
     svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M12 27C18 36 25 40 32 40C39 40 46 36 52 27" stroke="#C49A5B" stroke-width="2.2" stroke-linecap="round"/>
       <rect x="18" y="20" width="8" height="12" rx="3" stroke="#FAF7F2" stroke-width="1.8"/>
@@ -116,10 +116,10 @@ const TREATMENTS = [
     steps: [
       "Bite and alignment assessment with clear timeline",
       "Choice of modern braces or discreet clear aligners",
-      "Regular, unhurried adjustment follow-ups in Kothrud",
+      "Regular, unhurried adjustment visits in Kothrud",
     ],
     comfort:
-      "Predictable, gentle orthodontic forces explained clearly at every milestone.",
+      "Predictable, gentle orthodontic care explained clearly at every milestone.",
     svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M12 34C18 22 46 22 52 34" stroke="#C49A5B" stroke-width="2" stroke-linecap="round"/>
       <rect x="17" y="26" width="8" height="12" rx="2.5" stroke="#FAF7F2" stroke-width="1.8"/>
@@ -137,17 +137,17 @@ const TREATMENTS = [
     duration: "25 min",
     comfortTag: "Tell · Show · Do",
     title: "Gentle Pediatric Dentistry",
-    shortPromise: "Fear-free checkups, sealants & happy little visits",
+    shortPromise: "Calm checkups, sealants & happy little visits",
     summary:
-      "Warm, fear-free visits for children — preventive sealants, gentle fillings, and playful lifelong dental habits.",
+      "Warm, relaxed visits for children including preventive sealants, gentle fillings, and joyful lifelong habits.",
     bookingName: "Gentle Pediatric Dentistry",
     steps: [
-      "Friendly 'tell-show-do' introduction at your child's pace",
+      "Friendly Tell, Show & Do introduction at your child's pace",
       "Gentle cavity prevention, fluoride varnish & sealants",
-      "Practical brushing & nutrition tips for parents",
+      "Practical brushing and nutrition tips for parents",
     ],
     comfort:
-      "No rushing and no scary surprises — we earn every little patient's trust before picking up an instrument.",
+      "No rushing and no scary surprises. We earn every child's trust before picking up an instrument.",
     svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M32 10L49 17V31C49 42.5 41.5 50.5 32 54C22.5 50.5 15 42.5 15 31V17L32 10Z" fill="rgba(92,225,184,0.12)" stroke="#5CE1B8" stroke-width="2" stroke-linejoin="round"/>
       <path d="M25 25C25 22 27.5 20 30 20C31.2 20 32 20.8 32 20.8C32 20.8 32.8 20 34 20C36.5 20 39 22 39 25C39 29 36.5 32 35.8 36C35.3 38.5 34.4 40 33.4 40C32.4 40 32.3 37.5 32 37.5C31.7 37.5 31.6 40 30.6 40C29.6 40 28.7 38.5 28.2 36C27.5 32 25 29 25 25Z" stroke="#FAF7F2" stroke-width="1.8"/>
@@ -157,20 +157,20 @@ const TREATMENTS = [
     id: "extractions",
     category: "restorative",
     tag: "Oral Surgery & Urgent",
-    duration: "30–45 min",
-    comfortTag: "Digital X-Ray Guided",
+    duration: "30 to 45 min",
+    comfortTag: "Digital Scan Guided",
     title: "Wisdom Tooth & Emergency Care",
-    shortPromise: "Urgent toothache relief & atraumatic extractions",
+    shortPromise: "Urgent toothache relief & gentle extractions",
     summary:
-      "Prompt relief for sudden toothaches, swelling, and safe, minimally invasive simple or impacted wisdom tooth extractions.",
+      "Prompt relief for sudden toothaches, swelling, and safe, gentle simple or impacted wisdom tooth extractions.",
     bookingName: "Wisdom Tooth, Extractions & Emergency Care",
     steps: [
-      "Digital X-ray to map exact root and wisdom tooth position",
-      "Gentle, atraumatic extraction under thorough anesthesia",
-      "Clear post-surgery healing tips & direct follow-up support",
+      "Digital radiograph to map exact root and wisdom tooth position",
+      "Gentle extraction under thorough local anesthesia",
+      "Clear recovery instructions and direct follow up support",
     ],
     comfort:
-      "Step-by-step explanation before we begin so even nervous wisdom-tooth patients feel calm and safe.",
+      "Clear guidance before we begin so even nervous wisdom tooth patients feel calm and safe.",
     svg: `<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="13" y="13" width="38" height="38" rx="8" stroke="rgba(250,247,242,0.35)" stroke-width="1.6" stroke-dasharray="4 3"/>
       <path d="M24 20C19.5 20 17 23.5 17 28C17 32.5 19.8 35.5 21 40.5C21.8 43.8 23 46 25 46C27 46 27.8 42 28.8 39.2C29.5 37 30.6 36.5 32 36.5C33.4 36.5 34.5 37 35.2 39.2C36.2 42 37 46 39 46C41 46 42.2 43.8 43 40.5C44.2 35.5 47 32.5 47 28C47 23.5 44.5 20 40 20C37.2 20 34.8 21.6 32 21.6C29.2 21.6 26.8 20 24 20Z" stroke="#FAF7F2" stroke-width="1.9"/>
@@ -184,13 +184,13 @@ const TREATMENTS = [
     duration: "20 min Impression",
     comfortTag: "Slim Custom Fit",
     title: "Checkups, Sealants & Mouth Guards",
-    shortPromise: "Routine exams, sealants & custom night/sports guards",
+    shortPromise: "Routine exams, sealants & tailored mouth guards",
     summary:
-      "Comprehensive checkups, gum care, preventive sealants, and custom-fitted sports or night grinding guards.",
+      "Comprehensive checkups, gum care, preventive sealants, and custom sports or night grinding guards.",
     bookingName: "Custom Mouth Guards",
     steps: [
       "Thorough exam of teeth, gums, bite & existing crowns",
-      "Precision impression for slim, breathable custom guards",
+      "Precision impression for slim, breathable mouth guards",
       "Preventive plan to catch small issues early",
     ],
     comfort:
@@ -207,8 +207,8 @@ const CARE_FINDER_MAP = {
   pain: {
     label: "Recommended Visit · Gentle Relief Consult",
     title: "Toothache, Swelling or Cold Sensitivity",
-    desc: "Dr. Devyani will examine the tooth with a digital X-ray to pinpoint whether a tooth-colored filling, wisdom tooth care, or painless root canal will bring calm, lasting relief.",
-    duration: "30 – 45 mins",
+    desc: "Dr. Devyani will examine the tooth with a digital scan to pinpoint whether a natural filling, wisdom tooth care, or painless root canal will bring calm, lasting relief.",
+    duration: "30 to 45 mins",
     priority: "Urgent relief slots available",
     treatment: "Painless Root Canal Therapy",
   },
@@ -217,7 +217,7 @@ const CARE_FINDER_MAP = {
     title: "Ultrasonic Cleaning, Bonding & Smile Whitening",
     desc: "Ideal if it has been over 6 months since your last polish, or you want safe teeth whitening or cosmetic bonding for chips and gaps.",
     duration: "40 mins",
-    priority: "Zero-downtime visit",
+    priority: "No recovery downtime",
     treatment: "Scaling, Polishing & Teeth Whitening",
   },
   missing: {
@@ -230,16 +230,16 @@ const CARE_FINDER_MAP = {
   },
   kids: {
     label: "Recommended Visit · Happy Little Smiles",
-    title: "Fear-Free Pediatric Checkup & Prevention",
+    title: "Calm Pediatric Checkup & Prevention",
     desc: "A gentle, unhurried introduction for kids to check cavity risk, apply preventive sealants, and build positive habits without clinic anxiety.",
     duration: "25 mins",
-    priority: "Parent-friendly pacing",
+    priority: "Paced for children",
     treatment: "Gentle Pediatric Dentistry",
   },
   guard: {
     label: "Recommended Visit · Enamel Protection",
     title: "Custom Night Guard or Sports Mouth Guard",
-    desc: "If you wake up with jaw tightness, clench during work, or play contact sports, a slim custom-fitted guard shields your enamel effortlessly.",
+    desc: "If you wake up with jaw tightness, clench during work, or play contact sports, a slim custom guard shields your enamel effortlessly.",
     duration: "20 mins impression",
     priority: "Slim & breathable fit",
     treatment: "Custom Mouth Guards",
@@ -289,7 +289,7 @@ function updateClinicStatus() {
       textEl.textContent = "Closed for Tonight · Opens 10:00 AM · Kothrud, Pune";
     }
   } catch {
-    textEl.textContent = "Kothrud, Pune · Mon–Sat 10 AM–2 PM & 5–8 PM";
+    textEl.textContent = "Kothrud, Pune · Mon to Sat, 10 AM to 2 PM & 5 to 8 PM";
   }
 }
 
@@ -359,7 +359,7 @@ function renderTreatmentsAtelier() {
       </div>
 
       <div class="stage-journey">
-        <span class="stage-subhead">Your Visit, Step-by-Step</span>
+        <span class="stage-subhead">Your Visit Guide</span>
         <ol class="stage-steps">
           ${current.steps
             .map(
@@ -533,7 +533,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const date = document.getElementById("bk-date").value;
     const session =
       document.querySelector('input[name="session"]:checked')?.value ||
-      "Morning (10:00 AM – 2:00 PM)";
+      "Morning (10:00 AM to 2:00 PM)";
     const notes = document.getElementById("bk-notes").value.trim();
 
     document.getElementById("conf-name").textContent = name;

@@ -98,7 +98,7 @@
       announcedClean = true;
       enamelStrip?.classList.add("is-gleaming");
       if (enamelLabel) enamelLabel.textContent = "✦ Gleaming Smile";
-      showToast("✦ Spotless — Dr. Devyani approves of that gentle brushing.");
+      showToast("✦ Spotless! Dr. Devyani approves of that gentle brushing.");
     }
   }
 

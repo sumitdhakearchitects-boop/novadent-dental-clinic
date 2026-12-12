@@ -252,24 +252,34 @@
       </div>
     </section>
 
-    <!-- Signature Treatments -->
+    <!-- Signature Treatments (Editorial Atelier Showcase) -->
     <section class="section treatments" id="treatments">
       <div class="container">
         <div class="section-header-row reveal">
           <div>
-            <span class="eyebrow">02 · Curated Care</span>
+            <span class="eyebrow">02 · Curated Clinical Atelier</span>
             <h2 class="section-title">Signature Dental Treatments</h2>
+            <p class="treatments-sub">
+              Explore our complete Kothrud care menu — hover or select any treatment to preview
+              its step-by-step visit, comfort protocol, and chair time.
+            </p>
           </div>
           <div class="filter-pills" role="tablist" aria-label="Filter treatments">
-            <button type="button" class="filter-pill active" data-filter="all">All Care</button>
+            <button type="button" class="filter-pill active" data-filter="all">All Care (8)</button>
             <button type="button" class="filter-pill" data-filter="restorative">Restorative</button>
             <button type="button" class="filter-pill" data-filter="cosmetic">Cosmetic</button>
             <button type="button" class="filter-pill" data-filter="family">Family &amp; Kids</button>
           </div>
         </div>
 
-        <div class="treatments-grid" id="treatments-grid">
-          <!-- Populated cleanly via app.js -->
+        <div class="treatments-atelier reveal">
+          <div class="treatment-ledger" id="treatment-ledger" role="listbox" aria-label="Dental treatments list">
+            <!-- Populated cleanly via app.js -->
+          </div>
+
+          <aside class="treatment-stage" id="treatment-stage" aria-live="polite">
+            <!-- Live Spotlight Stage populated via app.js -->
+          </aside>
         </div>
       </div>
     </section>
@@ -531,7 +541,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <strong>NOVADENT DENTAL CLINIC</strong>
-        <span>Dr. Devyani Mahajan · Kothrud, Pune</span>
+        <span>Dr. Devyani Sudip Mahajan (B.D.S.) · Kothrud, Pune</span>
       </div>
       <div class="footer-links">
         <a href="#philosophy">Philosophy</a>
@@ -544,30 +554,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- Treatment Detail Modal -->
-  <div id="treatment-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="tm-title">
-    <div class="modal-card">
-      <button type="button" class="modal-close" data-close-modal="treatment-modal" aria-label="Close">×</button>
-      <span class="eyebrow" id="tm-category">Treatment</span>
-      <h3 id="tm-title" class="modal-title"></h3>
-      <p id="tm-desc" class="modal-lead"></p>
-      <div class="tm-details">
-        <div class="tm-box">
-          <h4>What to Expect</h4>
-          <ul id="tm-steps"></ul>
-        </div>
-        <div class="tm-box tm-comfort">
-          <h4>Comfort Promise</h4>
-          <p id="tm-comfort"></p>
-        </div>
-      </div>
-      <div class="modal-actions">
-        <button type="button" class="btn btn-primary" id="tm-book-btn">Book This Treatment</button>
-        <button type="button" class="btn btn-outline" data-close-modal="treatment-modal">Close</button>
-      </div>
-    </div>
-  </div>
 
   <!-- Appointment Booking Modal -->
   <div id="booking-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="bm-title">

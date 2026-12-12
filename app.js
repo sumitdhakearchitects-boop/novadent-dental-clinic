@@ -6,7 +6,7 @@ const TREATMENTS = [
   {
     id: "rct",
     category: "restorative",
-    tag: "Restorative",
+    tag: "Endodontics",
     icon: "✦",
     title: "Painless Root Canal Therapy",
     summary:
@@ -23,29 +23,29 @@ const TREATMENTS = [
   {
     id: "implants",
     category: "restorative",
-    tag: "Restorative",
+    tag: "Implants & Crowns",
     icon: "◈",
-    title: "Dental Implants & Bridges",
+    title: "Dental Implants, Crowns & Dentures",
     summary:
-      "Permanent, natural-looking tooth replacements engineered for comfortable chewing and lifelong facial harmony.",
-    bookingName: "Dental Implants & Bridges",
+      "Permanent implants, ceramic/zirconia/PFM crowns, fixed bridges, and comfortable custom dentures matched to your bite.",
+    bookingName: "Dental Implants, Crowns & Dentures",
     steps: [
-      "Detailed bite & bone density evaluation",
-      "Gentle placement with tailored healing guidance",
-      "Shade-matched ceramic crown for seamless aesthetics",
+      "Detailed bite & bone evaluation with digital X-rays",
+      "Tailored material guidance: ceramic, zirconia, PFM, or implants",
+      "Natural shade matching & smooth bite calibration",
     ],
     comfort:
-      "Minimally invasive planning keeps post-visit soreness mild, with clear step-by-step recovery support.",
+      "Minimally invasive planning and honest material guidance tailored to your chewing load and budget.",
   },
   {
     id: "whitening",
     category: "cosmetic",
-    tag: "Cosmetic",
+    tag: "Cosmetic & Hygiene",
     icon: "✧",
-    title: "Ultrasonic Scaling & Whitening",
+    title: "Scaling, Polishing & Whitening",
     summary:
-      "Gentle tartar removal and enamel-safe brightening that lifts coffee, tea, and everyday stains naturally.",
-    bookingName: "Scaling & Teeth Whitening",
+      "Gentle ultrasonic tartar removal and enamel-safe brightening that lifts coffee, tea, and everyday stains naturally.",
+    bookingName: "Scaling, Polishing & Teeth Whitening",
     steps: [
       "Warm-water ultrasonic scaling to refresh gums",
       "Smooth stain polishing for a silky enamel feel",
@@ -55,21 +55,38 @@ const TREATMENTS = [
       "Desensitizing mineral finish leaves teeth bright and comfortable — never chalky or overly sensitive.",
   },
   {
-    id: "crowns",
+    id: "bonding",
     category: "cosmetic",
     tag: "Cosmetic",
     icon: "◇",
-    title: "Crowns, Fillings & Smile Care",
+    title: "Cosmetic Bonding & Smile Makeovers",
     summary:
-      "Tooth-colored composite fillings and precision zirconia crowns crafted to blend invisibly with your smile.",
-    bookingName: "Crowns & Cosmetic Smile Care",
+      "Tooth-colored fillings, gap closure, and chip repair using minimally invasive aesthetic bonding.",
+    bookingName: "Cosmetic Bonding & Smile Makeovers",
     steps: [
       "Conservative tooth preparation preserving healthy enamel",
       "Accurate shade mapping in natural daylight",
-      "Smooth bite calibration so every chew feels natural",
+      "Micro-polishing for a seamless, natural luster",
     ],
     comfort:
-      "Zero dark metal margins — only biocompatible, luminous restorations customized to your face.",
+      "Quick, comfortable aesthetic touch-ups designed to enhance your natural smile without over-treatment.",
+  },
+  {
+    id: "ortho",
+    category: "cosmetic",
+    tag: "Orthodontics",
+    icon: "❖",
+    title: "Braces & Clear Aligners",
+    summary:
+      "Structured orthodontic care for teens and adults to gently align crowded teeth and balance your bite.",
+    bookingName: "Orthodontics (Braces & Aligners)",
+    steps: [
+      "Bite and alignment assessment with clear timeline",
+      "Choice of modern braces or discreet clear aligners",
+      "Regular, unhurried adjustment follow-ups in Kothrud",
+    ],
+    comfort:
+      "Predictable, gentle orthodontic forces explained clearly at every milestone.",
   },
   {
     id: "pediatric",
@@ -78,8 +95,8 @@ const TREATMENTS = [
     icon: "❋",
     title: "Gentle Pediatric Dentistry",
     summary:
-      "Warm, fear-free visits for children — building lifelong dental confidence through patience and playful care.",
-    bookingName: "Pediatric Dentistry",
+      "Warm, fear-free visits for children — preventive sealants, gentle fillings, and playful lifelong dental habits.",
+    bookingName: "Gentle Pediatric Dentistry",
     steps: [
       "Friendly 'tell-show-do' introduction at your child's pace",
       "Gentle cavity prevention, fluoride varnish & sealants",
@@ -89,18 +106,35 @@ const TREATMENTS = [
       "No rushing and no scary surprises — we earn every little patient's trust before picking up an instrument.",
   },
   {
+    id: "extractions",
+    category: "restorative",
+    tag: "Oral Surgery & Urgent",
+    icon: "✚",
+    title: "Wisdom Tooth & Emergency Care",
+    summary:
+      "Prompt relief for sudden toothaches, swelling, and safe, minimally invasive simple or impacted wisdom tooth extractions.",
+    bookingName: "Wisdom Tooth, Extractions & Emergency Care",
+    steps: [
+      "Digital X-ray to map exact root and wisdom tooth position",
+      "Gentle, atraumatic extraction under thorough anesthesia",
+      "Clear post-surgery healing tips & direct follow-up support",
+    ],
+    comfort:
+      "Step-by-step explanation before we begin so even nervous wisdom-tooth patients feel calm and safe.",
+  },
+  {
     id: "guards",
     category: "family",
-    tag: "Family & Kids",
+    tag: "Preventive",
     icon: "◎",
-    title: "Extractions & Custom Guards",
+    title: "Checkups, Sealants & Mouth Guards",
     summary:
-      "Atraumatic tooth extractions and custom-fitted night or sports mouth guards to protect enamel and jaw comfort.",
-    bookingName: "Extractions & Custom Mouth Guards",
+      "Comprehensive checkups, gum care, preventive sealants, and custom-fitted sports or night grinding guards.",
+    bookingName: "Custom Mouth Guards",
     steps: [
-      "Careful imaging and gentle pressure-free extraction technique",
+      "Thorough exam of teeth, gums, bite & existing crowns",
       "Precision impression for slim, breathable custom guards",
-      "Clear aftercare instructions with direct follow-up access",
+      "Preventive plan to catch small issues early",
     ],
     comfort:
       "Tailored guards relieve morning jaw tension and protect teeth without feeling bulky.",
@@ -111,34 +145,34 @@ const CARE_FINDER_MAP = {
   pain: {
     label: "Recommended Visit · Gentle Relief Consult",
     title: "Toothache, Swelling or Cold Sensitivity",
-    desc: "Dr. Devyani will examine the tooth with a quick X-ray to pinpoint whether a simple tooth-colored filling or painless root canal will bring calm, lasting relief.",
+    desc: "Dr. Devyani will examine the tooth with a digital X-ray to pinpoint whether a tooth-colored filling, wisdom tooth care, or painless root canal will bring calm, lasting relief.",
     duration: "30 – 45 mins",
-    priority: "Same-day relief slots prioritized",
+    priority: "Urgent relief slots available",
     treatment: "Painless Root Canal Therapy",
   },
   bright: {
     label: "Recommended Visit · Refresh & Brighten",
-    title: "Ultrasonic Cleaning & Smile Whitening",
-    desc: "Ideal if it has been over 6 months since your last polish or you want a naturally brighter smile for daily confidence or an upcoming celebration.",
+    title: "Ultrasonic Cleaning, Bonding & Smile Whitening",
+    desc: "Ideal if it has been over 6 months since your last polish, or you want safe teeth whitening or cosmetic bonding for chips and gaps.",
     duration: "40 mins",
     priority: "Zero-downtime visit",
-    treatment: "Scaling & Teeth Whitening",
+    treatment: "Scaling, Polishing & Teeth Whitening",
   },
   missing: {
     label: "Recommended Visit · Restorative Consultation",
-    title: "Dental Implant, Crown or Bridge Assessment",
-    desc: "We assess your bite and adjacent teeth to map out a durable, natural-looking restoration — explaining zirconia crown, bridge, and implant options transparently.",
+    title: "Dental Implant, Zirconia Crown or Bridge Assessment",
+    desc: "We assess your bite and explain ceramic, zirconia, PFM crowns, fixed bridges, dentures, or permanent implants in clear, simple terms.",
     duration: "30 mins",
     priority: "Custom smile plan",
-    treatment: "Dental Implants & Bridges",
+    treatment: "Dental Implants, Crowns & Dentures",
   },
   kids: {
     label: "Recommended Visit · Happy Little Smiles",
     title: "Fear-Free Pediatric Checkup & Prevention",
-    desc: "A gentle, unhurried introduction for kids to count teeth, check cavity risk, and build positive habits without clinic anxiety.",
+    desc: "A gentle, unhurried introduction for kids to check cavity risk, apply preventive sealants, and build positive habits without clinic anxiety.",
     duration: "25 mins",
     priority: "Parent-friendly pacing",
-    treatment: "Pediatric Dentistry",
+    treatment: "Gentle Pediatric Dentistry",
   },
   guard: {
     label: "Recommended Visit · Enamel Protection",
@@ -146,7 +180,7 @@ const CARE_FINDER_MAP = {
     desc: "If you wake up with jaw tightness, clench during work, or play contact sports, a slim custom-fitted guard shields your enamel effortlessly.",
     duration: "20 mins impression",
     priority: "Slim & breathable fit",
-    treatment: "Extractions & Custom Mouth Guards",
+    treatment: "Custom Mouth Guards",
   },
 };
 
@@ -167,7 +201,7 @@ function updateClinicStatus() {
 
     if (day === 0) {
       pill.classList.add("is-closed");
-      textEl.textContent = "Closed Today (Sunday) · Opens Mon 10:00 AM · Kothrud, Pune";
+      textEl.textContent = "Sunday: By Appointment · Call +91 78209 48994 · Kothrud, Pune";
     } else if (isMorning || isEvening) {
       pill.classList.remove("is-closed");
       textEl.textContent = isMorning
